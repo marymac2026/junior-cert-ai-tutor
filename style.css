@@ -1,0 +1,177 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f7f6;
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    flex-direction: column;
+}
+
+.container {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    width: 90%;
+    max-width: 700px;
+    margin: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    box-sizing: border-box; /* Include padding in width */
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+    width: 100%;
+}
+
+header h1 {
+    color: #2c3e50;
+    margin-bottom: 5px;
+    font-size: 2.5em;
+}
+
+.tagline {
+    font-style: italic;
+    color: #7f8c8d;
+    font-size: 1.1em;
+}
+
+.chat-container {
+    width: 100%;
+    height: 400px;
+    overflow-y: auto;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+    background-color: #fdfdfd;
+    display: flex;
+    flex-direction: column;
+}
+
+.message {
+    margin-bottom: 15px;
+    padding: 10px 15px;
+    border-radius: 8px;
+    line-height: 1.6;
+    max-width: 85%;
+    word-wrap: break-word; /* Ensure long words break */
+}
+
+.bot-message {
+    background-color: #ecf0f1;
+    align-self: flex-start;
+    margin-right: auto; /* Push to left */
+    border-bottom-left-radius: 0; /* Chat bubble effect */
+}
+
+.user-message {
+    background-color: #3498db;
+    color: white;
+    align-self: flex-end;
+    margin-left: auto; /* Push to right */
+    border-bottom-right-radius: 0; /* Chat bubble effect */
+}
+
+.message-content strong {
+    color: #2c3e50; /* Darker color for sender name */
+}
+
+.bot-message .message-content strong {
+    color: #2980b9; /* Slightly darker blue for bot name */
+}
+
+.input-container {
+    display: flex;
+    width: 100%;
+    margin-top: 10px;
+    gap: 10px; /* Space between textarea and button */
+    align-items: center; /* Vertically align textarea and button */
+}
+
+#userInput {
+    flex-grow: 1;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 1em;
+    resize: none; /* Prevent manual resizing */
+    box-sizing: border-box; /* Include padding in element's total width and height */
+    min-height: 50px; /* Minimum height for the textarea */
+    max-height: 100px; /* Maximum height */
+    overflow-y: auto; /* Add scroll if needed */
+}
+#userInput:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 2px rgba(52, 152, 219, 0.3);
+}
+
+#sendBtn {
+    padding: 12px 25px;
+    background-color: #3498db;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 1em;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    flex-shrink: 0; /* Prevent button from shrinking */
+    margin-left: 10px; /* Add margin to the left of the button */
+}
+
+#sendBtn:hover {
+    background-color: #2980b9;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 0.85em;
+    color: #7f8c8d;
+    width: 100%;
+}
+
+footer p {
+    margin: 5px 0;
+}
+
+.safety-note {
+    font-weight: bold;
+    color: #e74c3c; /* Red color for safety note */
+}
+
+.safety-note a {
+    color: #e74c3c;
+    text-decoration: underline;
+}
+
+.safety-note a:hover {
+    text-decoration: none;
+}
+
+/* Simple scrollbar styling for modern browsers */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f0f0f0;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #bdc3c7;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #95a5a6;
+}

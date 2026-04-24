@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Study Buddy - Your AI Learning Partner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🎓 Study Buddy</h1>
+            <p class="tagline">I won't give you the answers — but I'll help you find them yourself.</p>
+        </header>
+
+        <div class="chat-container" id="chatContainer">
+            <div class="message bot-message">
+                <div class="message-content">
+                    <strong>Study Buddy:</strong> Hi there! 👋 I'm your Study Buddy. I'm here to help you learn by asking you questions — not by giving you answers. Pick any topic you're studying and let's explore it together. What would you like to work on?
+                </div>
+            </div>
+        </div>
+
+        <div class="input-container">
+            <textarea id="userInput" placeholder="Type your question or topic here..." rows="2"></textarea>
+            <button id="sendBtn" onclick="sendMessage()">Ask</button>
+        </div>
+
+        <footer>
+            <p>Study Buddy uses the Socratic method to help you think critically and discover answers on your own.</p>
+            <p class="safety-note">If you're feeling upset or need someone to talk to, please reach out to a trusted adult or contact <a href="tel:1800666666">Childline Ireland: 1800 66 66 66</a>.</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
