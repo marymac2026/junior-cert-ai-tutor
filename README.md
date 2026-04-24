@@ -1,2 +1,2 @@
 # junior-cert-ai-tutor
-An AI-powered socratic tutor for academic subjects
+An AI-powered socratic tutor for academic subjects 
